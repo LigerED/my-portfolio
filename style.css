@@ -1,0 +1,197 @@
+/* Dark Mode Aesthetic */
+:root {
+    --bg-color: #0a0a0a;
+    --text-color: #e0e0e0;
+    --accent-color: #c0392b; /* Глубокий красный для Military Goth акцентов */
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+h1 { font-size: 3.5rem; margin-bottom: 10px; }
+.subtitle { font-size: 1.5rem; color: #888; margin-bottom: 20px; }
+.description { max-width: 600px; margin: 0 auto 30px; line-height: 1.6; }
+
+.btn {
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: all 0.4s ease; /* Плавность для всех свойств */
+    cursor: pointer;
+    border: 1px solid transparent;
+    display: inline-block;
+}
+
+/* Эффект для первичной кнопки */
+.primary { 
+    background-color: var(--accent-color); 
+    color: white; 
+    margin-right: 15px; 
+}
+
+.primary:hover { 
+    background-color: transparent;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 15px rgba(192, 57, 43, 0.5); /* Эффект свечения */
+}
+
+/* Эффект для вторичной кнопки */
+.secondary { 
+    border: 1px solid var(--accent-color); 
+    color: var(--accent-color); 
+}
+
+.secondary:hover { 
+    background-color: var(--accent-color);
+    color: white;
+    box-shadow: 0 0 15px rgba(192, 57, 43, 0.5); /* Эффект свечения */
+}
+
+.hero .container {
+    animation: fadeIn 1.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.skills {
+    padding: 80px 20px;
+    background-color: #121212; /* Чуть светлее фона hero, чтобы отделить блок */
+}
+
+.skills h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.skill-card {
+    background-color: #1a1a1a;
+    padding: 30px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    border-color: var(--accent-color);
+    transform: translateY(-10px);
+}
+
+.skill-card h3 {
+    color: var(--accent-color);
+    margin-bottom: 15px;
+}
+
+/* Добавляем строгий шрифт для навыков */
+.skill-card h3 {
+    font-family: 'Courier New', Courier, monospace; /* Технический шрифт */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 1.1rem;
+}
+
+.skill-card p {
+    color: #a0a0a0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.portfolio {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #0a0a0a;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    max-width: 1000px;
+    margin: 40px auto 0;
+}
+
+.project-card {
+    border: 1px solid #222;
+    padding: 40px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    border-color: var(--accent-color);
+}
+
+.view-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    color: #fff;
+    border: 1px solid #444;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.view-btn:hover {
+    background: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+/* Блок О себе */
+.about {
+    padding: 80px 20px;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about h2 { margin-bottom: 30px; }
+.about p { color: #ccc; line-height: 1.8; font-size: 1.1rem; }
+
+/* Футер */
+.footer {
+    padding: 60px 20px;
+    background-color: #050505;
+    text-align: center;
+    border-top: 1px solid #222;
+}
+
+.contact-links a {
+    color: var(--accent-color);
+    text-decoration: none;
+    margin: 0 15px;
+    font-family: 'Courier New', monospace;
+    font-weight: bold;
+}
+
+.contact-links a:hover { text-shadow: 0 0 8px var(--accent-color); }
+
+.copyright {
+    margin-top: 40px;
+    font-size: 0.8rem;
+    color: #444;
+}
