@@ -144,14 +144,18 @@ h1 { font-size: 3.5rem; margin-bottom: 10px; }
 .project-card--flightpool {
   position: relative;
   overflow: hidden;
+  /* Сохраняем твою обводку карточки */
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  /* Лёгкое затемнение поверх фото, чтобы текст читался, но самолёт не пропадал */
   background:
-    linear-gradient(180deg, rgba(14, 14, 14, 0.82) 0%, rgba(14, 14, 14, 0.72) 100%),
-    url("img/hero-plane.jpg") center / cover no-repeat;
+    linear-gradient(180deg, rgba(10, 16, 26, 0.58) 0%, rgba(10, 16, 26, 0.45) 100%),
+    url("img/hero-plane.jpg") center 65% / cover no-repeat;
 }
 
 .project-card--flightpool > * {
   position: relative;
   z-index: 1;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.75);
 }
 
 .project-card:hover {
