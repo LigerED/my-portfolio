@@ -143,10 +143,17 @@ h1 { font-size: 3.5rem; margin-bottom: 10px; }
 }
 
 .project-card--flightpool {
+  position: relative;
+  overflow: hidden;
   color: #FFFFFF;
   background:
-    linear-gradient(135deg, rgba(10, 22, 40, 0.88), rgba(10, 22, 40, 0.72)),
-    url("https://ligered.github.io/flightpool-landing/img/hero-plane.jpg") center / cover no-repeat;
+    linear-gradient(135deg, rgba(10, 22, 40, 0.86), rgba(10, 22, 40, 0.68)),
+    url("img/hero-plane.jpg") center / cover no-repeat;
+}
+
+.project-card--flightpool > * {
+  position: relative;
+  z-index: 1;
 }
 
 .project-card:hover {
