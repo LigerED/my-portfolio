@@ -127,6 +127,10 @@ h1 { font-size: 3.5rem; margin-bottom: 10px; }
     background-color: #0a0a0a;
 }
 
+.portfolio .container {
+  max-width: 960px; /* подгони под ширину контейнера из блока «Технологический стек» */
+}
+
 .portfolio-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -139,8 +143,10 @@ h1 { font-size: 3.5rem; margin-bottom: 10px; }
   flex-direction: column;
   align-items: center;
   height: 100%;
+  padding: 28px 24px;
   position: relative;
   overflow: hidden;
+  border-radius: 8px; /* если у тебя на карточках скругление */
 }
 
 .project-card .view-btn {
