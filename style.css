@@ -141,20 +141,17 @@ h1 { font-size: 3.5rem; margin-bottom: 10px; }
   /* Здесь остаются твои текущие отступы, рамка, выравнивание текста и т.д. */
 }
 
-.project-card > * {
+.project-card--flightpool {
   position: relative;
-  z-index: 1;
+  overflow: hidden;
+  background:
+    linear-gradient(180deg, rgba(12, 18, 28, 0.84) 0%, rgba(12, 18, 28, 0.72) 100%),
+    url("путь/к/картинке-самолёта.jpg") center / cover no-repeat;
 }
 
-.project-card--flightpool::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  background:
-    linear-gradient(180deg, rgba(14, 14, 14, 0.82) 0%, rgba(14, 14, 14, 0.72) 100%),
-    url("img/hero-plane.jpg") center / cover no-repeat;
-  pointer-events: none;
+.project-card--flightpool > * {
+  position: relative;
+  z-index: 1;
 }
 
 .project-card:hover {
