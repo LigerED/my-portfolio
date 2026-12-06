@@ -145,8 +145,8 @@ h1 { font-size: 3.5rem; margin-bottom: 10px; }
   position: relative;
   overflow: hidden;
   background:
-    linear-gradient(180deg, rgba(12, 18, 28, 0.84) 0%, rgba(12, 18, 28, 0.72) 100%),
-    url("путь/к/картинке-самолёта.jpg") center / cover no-repeat;
+    linear-gradient(180deg, rgba(14, 14, 14, 0.82) 0%, rgba(14, 14, 14, 0.72) 100%),
+    url("img/hero-plane.jpg") center / cover no-repeat;
 }
 
 .project-card--flightpool > * {
