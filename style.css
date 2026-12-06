@@ -128,17 +128,23 @@ h1 { font-size: 3.5rem; margin-bottom: 10px; }
 }
 
 .portfolio-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 40px;
-    max-width: 1000px;
-    margin: 40px auto 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
 }
 
 .project-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
   position: relative;
   overflow: hidden;
-  /* Здесь остаются твои текущие отступы, рамка, выравнивание текста и т.д. */
+}
+
+.project-card .view-btn {
+  margin-top: auto;
 }
 
 .project-card--flightpool {
@@ -162,13 +168,15 @@ h1 { font-size: 3.5rem; margin-bottom: 10px; }
     border-color: var(--accent-color);
 }
 
-.project-card--school {
-  position: relative;
-  overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+.project-card--school::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
   background:
-    linear-gradient(180deg, rgba(12, 22, 34, 0.68) 0%, rgba(12, 22, 34, 0.58) 100%),
+    linear-gradient(180deg, rgba(10, 18, 28, 0.74) 0%, rgba(10, 18, 28, 0.62) 100%),
     url("img/hero.jpg") center / cover no-repeat;
+  pointer-events: none;
 }
 
 .project-card--school > * {
