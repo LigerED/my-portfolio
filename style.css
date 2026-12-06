@@ -162,6 +162,21 @@ h1 { font-size: 3.5rem; margin-bottom: 10px; }
     border-color: var(--accent-color);
 }
 
+.project-card--school {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background:
+    linear-gradient(180deg, rgba(12, 22, 34, 0.68) 0%, rgba(12, 22, 34, 0.58) 100%),
+    url("img/hero.jpg") center / cover no-repeat;
+}
+
+.project-card--school > * {
+  position: relative;
+  z-index: 1;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.75);
+}
+
 .view-btn {
     display: inline-block;
     margin-top: 20px;
